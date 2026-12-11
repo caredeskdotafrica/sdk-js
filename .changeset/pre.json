@@ -1,8 +1,4 @@
 {
   "mode": "pre",
-  "tag": "alpha",
-  "initialVersions": {
-    "@caredesk/sdk": "0.0.0"
-  },
-  "changesets": []
+  "tag": "alpha"
 }
