@@ -12,6 +12,6 @@ Read these first:
 - Merge with merge commits only. Never squash or rebase.
 - The client will be generated from the OpenAPI contract plus hand-written helpers. Don't hand-write API methods before the contract exists.
 - Releases go through Changesets and `publish.yml` only. Never add an `NPM_TOKEN`, publish from a laptop, or rename `publish.yml` (the npm trusted publisher is bound to that filename). `docs/RELEASING.md` is the procedure.
-- The release license gate must keep failing until the MIT license is accepted and added. Don't weaken it.
+- The release license gate requires `"license": "MIT"` and the MIT `LICENSE` file. Don't weaken or remove it.
 - Pin GitHub Actions to full commit SHAs with a version comment.
 - The development machine has about 4 GB of RAM. Don't run installs, builds or test suites there. Push and let CI run them.

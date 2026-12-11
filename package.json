@@ -2,7 +2,7 @@
   "name": "@caredesk/sdk",
   "version": "0.0.0",
   "description": "JavaScript and TypeScript client for the Caredesk API.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "sideEffects": false,
   "repository": {
